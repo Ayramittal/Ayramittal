@@ -1,8 +1,11 @@
 Hi, I'm Ayra mittal 💻
 Computer Science Student at SRM IST | Aspiring Software Engineer | Machine Learning & Data Analytics Enthusiast 📍 Chennai, India
+
 I am passionate about exploring the intersection of data and technology to build smart, impactful solutions. My interests span machine learning, data analytics, and software development. I thrive on finding patterns in data and transforming them into intelligent applications that make a real difference.
 
 
+🌐 Socials
+<p align="center"> <a href="https://linkedin.com/in/https://www.linkedin.com/in/ayra-mittal-15b5b9339/"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/></a> <a href="mailto:ayraamittal@gmail.com"><img src="https://img.shields.io/badge/Email-Reach%20Out-red?style=for-the-badge&logo=gmail"/></a> </p>
 
 🛠️ Tech Stack
 💻 Languages
@@ -17,3 +20,5 @@ I am passionate about exploring the intersection of data and technology to build
 <p> <img src="https://skillicons.dev/icons?i=mysql" /> </p>
 🎨 Design
 <p> <img src="https://skillicons.dev/icons?i=bootstrap" /> <img src="https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white"/> <img src="https://img.shields.io/badge/Photoshop-%2331A8FF.svg?style=for-the-badge&logo=AdobePhotoshop&logoColor=white"/> </p>
+
+
