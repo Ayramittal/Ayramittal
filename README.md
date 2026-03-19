@@ -5,7 +5,8 @@ I am passionate about exploring the intersection of data and technology to build
 
 
 🌐 Socials
-<p align="center"> <a href="https://linkedin.com/in/https://www.linkedin.com/in/ayra-mittal-15b5b9339/"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/></a> <a href="mailto:ayraamittal@gmail.com"><img src="https://img.shields.io/badge/Email-Reach%20Out-red?style=for-the-badge&logo=gmail"/></a> </p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/ayra-mittal-15b5b9339/)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ayraamittal@gmail.com)
 
 🛠️ Tech Stack
 💻 Languages
